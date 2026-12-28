@@ -32,7 +32,7 @@ Make me the SQL widget from https://github.com/kivelabsfi/learning-iphone-widget
 
 **3. Tap Review, then allow it.** The button is on the card that Claude sends you. It lets the widget get your daily lesson.
 
-**4. Put it on your Home Screen.** Hold an empty spot, tap **Edit**, **Add Widget**, **Claude**, and add **Widgets**. Then hold the new widget, tap **Edit Widget** and choose your course.
+**4. Put it on your Home Screen.** Tap **How to install** under the widget and Claude shows you how. Or do it yourself: hold an empty spot, tap **Edit**, **Add Widget**, **Claude**, and add **Widgets**. Then hold the new widget, tap **Edit Widget** and choose your course.
 
 You need iOS 26.4 or later, the newest Claude app, and a Claude plan that has widgets. Pick Medium or Large for Python and SQL.
 
