@@ -2,6 +2,10 @@
 
 Three iPhone widgets that teach you a little every day, right on the Home Screen. Free, no account, no ads.
 
+![Three iPhones: IELTS Daily asking to fill a phrase, Python Daily asking what code gives, and SQL Daily showing a correct answer](images/widgets.png)
+
+*Drawn from the real widgets and cards. Fonts look slightly different on an iPhone.*
+
 | Widget | Each day | Whole course |
 |---|---|---|
 | **IELTS Daily** | 20 new words, then a 10-question test that fills each word into a phrase | 3,280 words in 164 days, with Thai meanings |
