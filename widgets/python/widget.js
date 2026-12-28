@@ -1,5 +1,5 @@
 // Python Daily: Python from zero to senior: 10 new cards a day, then a 5-question test. Missed cards come back first.
-// An iPhone widget for the Claude app. Lessons: https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/lessons/python/<day>.json (read-only).
+// An iPhone widget for the Claude app. Lessons: https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/python/<day>.json (read-only).
 
 // Days are counted as whole numbers since 1 Jan 1970 (a Thursday), in the phone's own time zone.
 const dayNumber = (ms, zone) => {
@@ -34,7 +34,7 @@ const main = (label, action, args, more) => Button({ action, args },
 const tile = icon => Icon(icon, { font: 20, color: ACCENT, width: 36, height: 36, background: P("#2A3B73", "#1A2447"), cornerRadius: 12 });
 const root = { containerBackground: GROUND, tint: ACCENT, color: INK, padding: 4, maxWidth: "infinity", maxHeight: "infinity" };
 const CO = {
-  py: { url: "https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/lessons/python/", fresh: 10, test: 5, unit: "card", icon: "code", name: "Python", short: "Python", ready: "New lesson ready", small: "New lesson", row: 1 },
+  py: { url: "https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/python/", fresh: 10, test: 5, unit: "card", icon: "code", name: "Python", short: "Python", ready: "New lesson ready", small: "New lesson", row: 1 },
 };
 const blank = () => ({ day: null, pack: null, i: 0, pick: null, right: 0, tright: 0, xp: 0, seen: 0, miss: [] });
 const keyOf = () => "py";

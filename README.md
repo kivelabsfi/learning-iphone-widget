@@ -38,7 +38,7 @@ You need iOS 26.4 or later, the newest Claude app, and a Claude plan that has wi
 
 ## Your data
 
-The widget only downloads the day's lesson file. Your answers, streak and missed cards stay in the widget.
+The widget only downloads the day's lesson file, through [jsDelivr](https://www.jsdelivr.com), a free service that delivers files from GitHub. It counts how often each lesson is downloaded, so we can see how many people learn each day. We only see the totals, never who you are. Your answers, streak and missed cards stay in the widget.
 
 ## What is in here
 

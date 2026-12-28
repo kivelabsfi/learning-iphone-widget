@@ -2,7 +2,7 @@
  "name": "Python Daily",
  "prompt": "Python from zero to senior: 10 new cards a day, then a 5-question test. Missed cards come back first.",
  "hosts": [
-  "raw.githubusercontent.com"
+  "cdn.jsdelivr.net"
  ],
  "location": false,
  "settings": [],
