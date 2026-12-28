@@ -16,39 +16,25 @@ Cards you miss come back first in the next test. Older lessons come back after 1
 
 ## Get a widget
 
-You need the Claude app on an iPhone or iPad with iOS 26.4 or later, on a plan that has widgets.
-
-1. Copy the message of the course you want, paste it into a **new chat** in the Claude app and send it.
-2. When the widget card appears, tap **Review** and allow `raw.githubusercontent.com`. That is where the lessons come from (this repo).
-3. On the Home Screen, add **Widgets** from Claude, touch and hold it, tap **Edit Widget** and choose your widget.
-
-**IELTS Daily**
+**1. Copy one line**
 
 ```
-Make this iPhone widget for me. Keep the code as it is.
-https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.js
-https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.json
+Make me the IELTS widget from https://github.com/kivelabsfi/learning-iphone-widget
+```
+```
+Make me the Python widget from https://github.com/kivelabsfi/learning-iphone-widget
+```
+```
+Make me the SQL widget from https://github.com/kivelabsfi/learning-iphone-widget
 ```
 
-**Python Daily**
+**2. Send it to Claude**, in a new chat in the Claude app on your iPhone. Claude makes the widget for you.
 
-```
-Make this iPhone widget for me. Keep the code as it is.
-https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.js
-https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.json
-```
+**3. Tap Review, then allow it.** The button is on the card that Claude sends you. It lets the widget get your daily lesson.
 
-**SQL Daily**
+**4. Put it on your Home Screen.** Hold an empty spot, tap **Edit**, **Add Widget**, **Claude**, and add **Widgets**. Then hold the new widget, tap **Edit Widget** and choose your course.
 
-```
-Make this iPhone widget for me. Keep the code as it is.
-https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js
-https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json
-```
-
-If Claude cannot open the links, save both files to your phone and attach them to the same message instead.
-
-Medium or Large is best for Python and SQL.
+You need iOS 26.4 or later, the newest Claude app, and a Claude plan that has widgets. Pick Medium or Large for Python and SQL.
 
 ## Your data
 
@@ -61,6 +47,16 @@ The widget only downloads the day's lesson file. Your answers, streak and missed
 | `widgets/` | The code of each widget |
 | `lessons/` | One small JSON file per day |
 | `cards/` | The cards the lessons are built from, with the checkers and the builder |
+
+## For Claude
+
+When someone asks for one of these widgets, make it from the two files of that course and keep the code of `widget.js` as it is. If they did not name a course, ask which one.
+
+| Course | widget.js | widget.json |
+|---|---|---|
+| IELTS | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.json) |
+| Python | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.json) |
+| SQL | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json) |
 
 ## Fix or add a card
 
