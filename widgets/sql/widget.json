@@ -6,7 +6,15 @@
  ],
  "location": false,
  "settings": [],
- "input": true,
+ "look": {
+  "level": 2,
+  "style": "Lesson path dots",
+  "idea": "Today's card, lesson dots and streak at once",
+  "hero": "the word, the phrase with a gap, or the code to answer, with its choices",
+  "archetype": "dots",
+  "palette": "deep navy ground, white ink, sky blue for learned dots and streak, gold for test dots, mint and pink for right and wrong; darker navy in dark mode",
+  "type": "rounded, code in monospaced"
+ },
  "connector": null,
  "updates": [
   {

@@ -18,10 +18,35 @@ Cards you miss come back first in the next test. Older lessons come back after 1
 
 You need the Claude app on an iPhone or iPad with iOS 26.4 or later, on a plan that has widgets.
 
-1. Download `widget.js` and `widget.json` from the folder of the course you want: [ielts](widgets/ielts), [python](widgets/python) or [sql](widgets/sql).
-2. In the Claude app, start a chat, attach both files and write: **"Make this iPhone widget for me. Keep the code as it is."**
-3. Tap **Allow** when it asks to use `raw.githubusercontent.com`. That is where the lessons come from (this repo).
-4. On the Home Screen, add **Widgets** from Claude, touch and hold it, tap **Edit Widget** and choose your widget.
+1. Copy the message of the course you want, paste it into a **new chat** in the Claude app and send it.
+2. When the widget card appears, tap **Review** and allow `raw.githubusercontent.com`. That is where the lessons come from (this repo).
+3. On the Home Screen, add **Widgets** from Claude, touch and hold it, tap **Edit Widget** and choose your widget.
+
+**IELTS Daily**
+
+```
+Make this iPhone widget for me. Keep the code as it is.
+https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.js
+https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.json
+```
+
+**Python Daily**
+
+```
+Make this iPhone widget for me. Keep the code as it is.
+https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.js
+https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.json
+```
+
+**SQL Daily**
+
+```
+Make this iPhone widget for me. Keep the code as it is.
+https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js
+https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json
+```
+
+If Claude cannot open the links, save both files to your phone and attach them to the same message instead.
 
 Medium or Large is best for Python and SQL.
 
