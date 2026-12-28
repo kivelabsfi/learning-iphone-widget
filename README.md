@@ -8,7 +8,7 @@ Three iPhone widgets that teach you a little every day, right on the Home Screen
 
 | Widget | Each day | Whole course |
 |---|---|---|
-| **IELTS Daily** | 20 new words, then a 10-question test that fills each word into a phrase | 3,280 words in 164 days, with Thai meanings |
+| **IELTS Daily** | 20 new words, then a 10-question test that fills each word into a phrase | 3,280 words in 164 days, with simple English meanings |
 | **Python Daily** | 10 new cards, then a 5-question test | 1,200 cards in 120 days, zero to senior |
 | **SQL Daily** | 10 new cards, then a 5-question test | 600 cards in 60 days, zero to senior |
 

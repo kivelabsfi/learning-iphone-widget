@@ -79,7 +79,7 @@ const view = ctx => {
     st: streakOf(x => countOn(s, k, x) >= co.fresh + co.test, today),
     stats: [[co.unit + "s", String(learned)], ["earned", c.xp + " XP"], ["test today", fresh && c.i > learnt ? c.tright + " of " + nTest : "—"]] };
   if (k === "v") return { ...base, kind: test ? "phrase" : "word", q: test ? blankOut(e) : e[0], sub: test ? testNo : e[1], say: test ? e[0] : e[2],
-    mid: (ok ? "" : "Answer: ") + (test ? e[0] : e[2]) + " · " + e[5], big: (test ? e[0] : e[2]) + " · " + e[5], long2: test ? e[2] : "“" + e[6] + "”", lines2: 1 };
+    mid: (ok ? "" : "Answer: ") + (test ? e[0] + " · " + e[2] : e[2]), big: test ? e[0] : e[2], long2: test ? e[2] : "“" + e[6] + "”", lines2: 1 };
   return { ...base, kind: e[1] === "code" ? "code" : "ask", q: e[2] ?? "", data: e[7] ?? "", ql: String(e[2] ?? "").split("\n").length, sub: e[7] ? e[7] : test ? testNo : (pk?.stage ? pk.stage + " · " : "") + (e[0] ?? ""), say: e[3],
     mid: ok ? e[6] : "Answer: " + e[3], big: "Answer: " + e[3], long2: e[6], lines2: 2 };
 };
