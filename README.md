@@ -48,4 +48,4 @@ The cards were written with AI. Every code answer was run, the concept cards got
 
 ## Licence
 
-Being decided; until then you are welcome to use the widgets yourself. Not affiliated with or endorsed by the owners of IELTS, Anthropic or Apple.
+MIT, see [LICENSE](LICENSE). Not affiliated with or endorsed by the owners of IELTS, Anthropic or Apple.
