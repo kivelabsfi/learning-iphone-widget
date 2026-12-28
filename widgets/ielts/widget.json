@@ -1,0 +1,23 @@
+{
+ "name": "IELTS Daily",
+ "prompt": "IELTS band 7 vocabulary: 20 new words a day, then a 10-question test that fills each word into a phrase. Missed words come back first.",
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "input": true,
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"stages": [[1, "Foundations"], [8, "Intermediate"], [14, "Advanced"], [18, "Senior"]],
+ "units": [
+ ["SELECT basics", ["SELECT values, columns and AS", "arithmetic, integer division and string concat ||", "DISTINCT and LIMIT / OFFSET"]],
+ ["Filtering", ["WHERE with =, <>, <, >", "AND, OR, NOT and parentheses", "IN, BETWEEN, LIKE and wildcards"]],
+ ["NULL", ["NULL is unknown: = NULL versus IS NULL", "NULL in math, comparisons and three-valued logic", "COALESCE and NULLIF"]],
+ ["Sorting and types", ["ORDER BY, ASC, DESC, many keys", "where NULLs sort and NULLS FIRST/LAST", "CAST, types and implicit conversion traps"]],
+ ["Functions", ["string functions: LENGTH, UPPER, SUBSTR, TRIM, REPLACE", "number functions: ROUND, ABS, % modulo", "CASE WHEN for derived values"]],
+ ["Aggregates", ["COUNT(*) versus COUNT(col) versus COUNT(DISTINCT col)", "SUM, AVG, MIN, MAX and NULLs", "aggregates over empty sets"]],
+ ["GROUP BY", ["GROUP BY one and many columns", "HAVING versus WHERE", "the logical order: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"]],
+ ["Joins", ["INNER JOIN and ON", "LEFT JOIN and the unmatched NULLs", "join row counts: duplicates and fan-out"]],
+ ["More joins", ["self joins", "CROSS JOIN and accidental cartesian products", "filters in ON versus WHERE with LEFT JOIN"]],
+ ["Subqueries", ["scalar subqueries", "IN and EXISTS subqueries", "NOT IN with NULLs, and NOT EXISTS"]],
+ ["Set operations", ["UNION versus UNION ALL", "INTERSECT and EXCEPT", "column count, order and types in set operations"]],
+ ["Changing data", ["INSERT, UPDATE, DELETE", "UPDATE or DELETE without WHERE, and RETURNING", "UPSERT: INSERT ... ON CONFLICT"]],
+ ["Designing tables", ["CREATE TABLE, data types and PRIMARY KEY", "NOT NULL, UNIQUE, CHECK, DEFAULT", "FOREIGN KEY and ON DELETE"]],
+ ["CTEs", ["WITH: naming a subquery", "several CTEs chained", "recursive CTEs: counting and trees"]],
+ ["Window functions", ["ROW_NUMBER, RANK, DENSE_RANK", "PARTITION BY and running totals with SUM OVER", "LAG, LEAD and frames (ROWS BETWEEN)"]],
+ ["Indexes", ["what an index is (B-tree) and when it helps", "composite indexes and the leftmost prefix rule", "covering indexes, selectivity and the cost of writes"]],
+ ["Query plans", ["EXPLAIN and reading a plan (scan versus seek)", "sargable predicates: functions on indexed columns", "pagination: OFFSET versus keyset"]],
+ ["Transactions", ["BEGIN, COMMIT, ROLLBACK and atomicity", "ACID and isolation levels", "anomalies: dirty, non-repeatable, phantom reads, lost updates"]],
+ ["Concurrency and scale", ["locks, deadlocks and SELECT ... FOR UPDATE", "MVCC, VACUUM and long transactions", "replication, read replicas and partitioning"]],
+ ["Senior practice", ["normalization (1NF to 3NF) and when to denormalize", "safe migrations, zero-downtime changes and backups", "SQL injection, least privilege and the N+1 problem"]]
+]}
