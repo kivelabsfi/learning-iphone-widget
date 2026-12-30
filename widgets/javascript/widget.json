@@ -1,0 +1,31 @@
+{
+ "name": "JavaScript Daily",
+ "prompt": "JavaScript, then TypeScript, from zero to senior: 10 new cards a day, then a 5-question test. Missed cards come back first.",
+ "hosts": [
+  "cdn.jsdelivr.net"
+ ],
+ "location": false,
+ "settings": [],
+ "look": {
+  "level": 2,
+  "style": "Lesson path dots",
+  "idea": "Today's card, lesson dots and streak at once",
+  "hero": "the word, the phrase with a gap, or the code to answer, with its choices",
+  "archetype": "dots",
+  "palette": "deep navy ground, white ink, sky blue for learned dots and streak, gold for test dots, mint and pink for right and wrong; darker navy in dark mode",
+  "type": "rounded, code in monospaced"
+ },
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

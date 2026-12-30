@@ -95,7 +95,7 @@ const next = (k, o = {}) => main("Next", "next", { k }, { maxWidth: "infinity", 
 const start = (o = {}) => main("Start", "start", undefined, { maxWidth: "infinity", ...o });
 const again = (k, o = {}) => main("Test again", "again", { k }, { maxWidth: "infinity", ...o });
 const flame = (n, font, word) => HStack({ spacing: 4 }, Icon("fire", { font: 17, style: "fill", color: ACCENT, label: "Streak" }), t(word ? plural(n, "day") : String(n), font, "semibold", { fixedSize: true }));
-const question = (v, size, o = {}) => v.kind === "code" ? t(v.q, size === "l" ? 17 : 13, "semibold", { design: "monospaced", lineLimit: Math.min(3, String(v.q).split("\n").length), minScale: size === "l" ? 0.75 : 0.6, ...LEFT, frameAlign: "topLeading", ...o })
+const question = (v, size, o = {}) => v.kind === "code" ? t(v.q, size === "l" ? 17 : 13, "semibold", { design: "monospaced", lineLimit: Math.min(3, String(v.q).split("\n").length), minScale: size === "l" ? 0.75 : 0.5, ...LEFT, frameAlign: "topLeading", ...o })
   : v.kind === "ask" ? t(v.q, size === "l" ? 17 : 13, "semibold", { lineLimit: size === "l" ? 2 : 3, minScale: 0.75, ...LEFT, frameAlign: "topLeading", ...o })
   : v.kind === "phrase" ? t(v.q, size === "l" ? 20 : 13, "semibold", { lineLimit: size === "l" ? 2 : 3, ...LEFT, frameAlign: "topLeading", ...o })
   : t(v.q, size === "l" ? 28 : size === "m" ? 20 : 17, "bold", { minScale: 0.6, accentable: true, ...LEFT, frameAlign: "topLeading", ...o });
@@ -167,11 +167,11 @@ widget = {
         VStack({ margin: { horizontal: -4, bottom: -4 } }, v.answered ? next(v.k, { height: 36 }) : main("Reveal", "reveal", { k: v.k }, { maxWidth: "infinity", height: 36 })));
     }
     if (f === "medium") {
-      const ask = v.mode === "quiz" && v.kind === "ask", data = v.mode === "quiz" && !!v.data, q = v.mode === "quiz" ? question(v, "m", { height: ask || data ? 64 : 50, padding: { top: 6 } })
+      const ask = v.mode === "quiz" && v.kind === "ask", data = v.mode === "quiz" && !!v.data, long = v.kind === "code" && v.ql > 2, q = v.mode === "quiz" ? question(v, "m", { height: ask || data || long ? 64 : 50, padding: { top: 6 } })
         : t(v.mode === "new" ? "Day " + v.lesson : plural(v.learned, v.co.unit), 20, "bold", { height: 50, ...LEFT, frameAlign: "topLeading", padding: { top: 6 } });
-      const lw = data && v.kind === "code" && !v.answered ? 186 : 118, left = VStack({ align: "leading", spacing: 0, width: lw, maxHeight: "infinity" },
+      const lw = (data || v.k === "js") && v.kind === "code" && !v.answered && v.mode === "quiz" ? (v.k === "js" ? 166 : 186) : 118, left = VStack({ align: "leading", spacing: 0, width: lw, maxHeight: "infinity" },
         data ? second(v.data, 13, { lineLimit: 2, minScale: 0.7, design: "monospaced", ...LEFT }) : HStack({ spacing: 4 }, t(v.head, 15, "semibold", { color: GRAY }), Spacer({ minLength: 4 }), flame(v.st, 15)),
-        q, Spacer({ minLength: 4 }), ask || data ? null : goalDots(v.dots, 118));
+        q, Spacer({ minLength: 4 }), ask || data || (long && v.mode === "quiz") ? null : goalDots(v.dots, 118));
       const box = { align: "leading", spacing: 4, height: 112, ...LEFT }, edge = b => VStack({ margin: { trailing: -4 } }, b);
       const right = v.mode === "new" ? VStack(box, t(v.co.ready, 15, "semibold"), second(v.co.fresh + " new, " + v.co.test + " test", 13), Spacer({ minLength: 4 }), edge(start({ height: 36 })))
         : v.mode === "done" ? VStack(box, HStack({ spacing: 6 }, Icon("trophy", { font: 17, style: "fill", color: GOLD, label: "Done" }), t("Day " + v.lesson + " done", 15, "semibold")),

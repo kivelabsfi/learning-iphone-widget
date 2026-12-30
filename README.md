@@ -1,6 +1,6 @@
 # Daily Lessons
 
-Three iPhone widgets that teach you a little every day, right on the Home Screen. Free, no account, no ads.
+Four iPhone widgets that teach you a little every day, right on the Home Screen. Free, no account, no ads.
 
 ![Three iPhones: IELTS Daily asking to fill a phrase, Python Daily asking what code gives, and SQL Daily showing a correct answer](images/widgets.png)
 
@@ -11,30 +11,25 @@ Three iPhone widgets that teach you a little every day, right on the Home Screen
 | **IELTS Daily** | 20 new words, then a 10-question test that fills each word into a phrase | 3,280 words in 164 days, with simple English meanings |
 | **Python Daily** | 10 new cards, then a 5-question test | 1,200 cards in 120 days, zero to senior |
 | **SQL Daily** | 10 new cards, then a 5-question test | 600 cards in 60 days, zero to senior |
+| **JavaScript Daily** | 10 new cards, then a 5-question test | 900 cards in 90 days, JavaScript then TypeScript, zero to senior |
 
 Cards you miss come back first in the next test. Older lessons come back after 1, 2, 4, 7, 14 and 30 lessons. If you skip a day, the lesson waits for you.
 
 ## Get a widget
 
-**1. Copy one line**
+**1. Copy this line**
 
 ```
-Make me the IELTS widget from https://github.com/kivelabsfi/learning-iphone-widget
-```
-```
-Make me the Python widget from https://github.com/kivelabsfi/learning-iphone-widget
-```
-```
-Make me the SQL widget from https://github.com/kivelabsfi/learning-iphone-widget
+Make me a learning widget from https://github.com/kivelabsfi/learning-iphone-widget
 ```
 
-**2. Send it to Claude**, in a new chat in the Claude app on your iPhone. Claude makes the widget for you.
+**2. Send it to Claude**, in a new chat in the Claude app on your iPhone. Claude asks which course you want, then makes the widget for you.
 
 **3. Tap Review, then allow it.** The button is on the card that Claude sends you. It lets the widget get your daily lesson.
 
 **4. Put it on your Home Screen.** Tap **How to install** under the widget and Claude shows you how. Or do it yourself: hold an empty spot, tap **Edit**, **Add Widget**, **Claude**, and add **Widgets**. Then hold the new widget, tap **Edit Widget** and choose your course.
 
-You need iOS 26.4 or later, the newest Claude app, and a Claude plan that has widgets. Pick Medium or Large for Python and SQL.
+You need iOS 26.4 or later, the newest Claude app, and a Claude plan that has widgets. Pick Medium or Large for Python, SQL and JavaScript.
 
 ## Your data
 
@@ -57,6 +52,7 @@ When someone asks for one of these widgets, make it from the two files of that c
 | IELTS | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/ielts/widget.json) |
 | Python | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/python/widget.json) |
 | SQL | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json) |
+| JavaScript | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.json) |
 
 ## Fix or add a card
 
@@ -67,7 +63,14 @@ python3 cards/sql/check_sql.py cards/sql/raw/L01-20.jsonl 1 20
 python3 cards/sql/build_packs.py
 ```
 
-The Python and SQL checkers run every code card and compare the result with the stated answer. Only check cards you trust: they run on your machine.
+The JavaScript checker needs Node 22 or later and TypeScript:
+
+```
+npm install --prefix cards/javascript typescript@6
+node cards/javascript/check_js.mjs cards/javascript/raw/L01-18.jsonl 1 18
+```
+
+The Python, SQL and JavaScript checkers run every code card and compare the result with the stated answer. Only check cards you trust: they run on your machine.
 
 The cards were written with AI. Every code answer was run, the concept cards got a second review, and the IELTS words were only spot-checked, so mistakes can remain. Please open an issue if you find one.
 
