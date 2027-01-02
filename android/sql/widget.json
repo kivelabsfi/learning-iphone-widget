@@ -1,0 +1,32 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "SQL Daily",
+ "prompt": "SQL from zero to senior: 10 new cards a day, then a 5-question test. Missed cards come back first.",
+ "look": {
+  "level": 2,
+  "style": "Lesson path dots",
+  "manner": true,
+  "idea": "Today's card, its answers and the lesson so far",
+  "hero": "the code or the question, as large as its room lets it be",
+  "archetype": "tiles",
+  "palette": "deep navy ground, white ink, white answer pills, sky blue dots, mint for right and pink for wrong; darker navy in dark mode",
+  "type": "default, code in monospace"
+ },
+ "hosts": [
+  "cdn.jsdelivr.net"
+ ],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
