@@ -1,5 +1,5 @@
 // SQL Daily: SQL from zero to senior: 10 new cards a day, then a 5-question test. Missed cards come back first.
-// An Android widget for the Claude app. Beta: not tried on a real phone yet. Lessons: https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/sql/<day>.json (read-only).
+// An Android widget for the Claude app. Lessons: https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/sql/<day>.json (read-only).
 
 const COURSE = { key: "sq", url: "https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/sql/", fresh: 10, test: 5, of: 60, rows: 3, unit: "card", icon: "database", name: "SQL", ready: "New lesson ready" };
 const WORDS = COURSE.key === "v";   // word cards: [word, kind, meaning, wrong, wrong, note, phrase, sentence]. Code cards: [topic, "code" | "ask", question, answer, wrong, wrong, why, data?]

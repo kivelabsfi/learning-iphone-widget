@@ -1,5 +1,5 @@
 // IELTS Daily: IELTS band 7 vocabulary: 20 new words a day, then a 10-question test that fills each word into a phrase. Missed words come back first.
-// An Android widget for the Claude app. Beta: not tried on a real phone yet. Lessons: https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/ielts/<day>.json (read-only).
+// An Android widget for the Claude app. Lessons: https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/ielts/<day>.json (read-only).
 
 const COURSE = { key: "v", url: "https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/ielts/", fresh: 20, test: 10, of: 164, rows: 1, unit: "word", icon: "bookClosed", name: "IELTS", ready: "New words ready" };
 const WORDS = COURSE.key === "v";   // word cards: [word, kind, meaning, wrong, wrong, note, phrase, sentence]. Code cards: [topic, "code" | "ask", question, answer, wrong, wrong, why, data?]

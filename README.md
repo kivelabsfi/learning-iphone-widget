@@ -1,6 +1,6 @@
 # Daily Lessons
 
-Four widgets for iPhone and Android (beta) that teach you a little every day, right on the Home Screen. Free, no account, no ads.
+Four widgets for iPhone and Android that teach you a little every day, right on the Home Screen. Free, no account, no ads.
 
 ![Three iPhones: IELTS Daily asking to fill a phrase, Python Daily asking what code gives, and SQL Daily showing a correct answer](images/widgets.png)
 
@@ -31,13 +31,13 @@ Make me a learning widget from https://github.com/kivelabsfi/learning-iphone-wid
 
 You need iOS 26.4 or later, the newest Claude app, and a Claude plan that has widgets. Pick Medium or Large for Python, SQL and JavaScript.
 
-## Get it on Android (beta)
+## Get it on Android
 
 ![Two Android phones with the widgets in large, wide, tall and small](images/android.png)
 
 *A drawing, not a photo: the phones are drawn, the widgets come from their real code.*
 
-**Beta: these have not been tried on a real phone yet.** If something looks wrong, please [open an issue](https://github.com/kivelabsfi/learning-iphone-widget/issues) with a screenshot.
+If something looks wrong, please [open an issue](https://github.com/kivelabsfi/learning-iphone-widget/issues) with a screenshot.
 
 **1. Copy this line**
 
@@ -62,7 +62,7 @@ The widget only downloads the day's lesson file, through [jsDelivr](https://www.
 | Folder | What |
 |---|---|
 | `widgets/` | The code of each iPhone widget |
-| `android/` | The code of each Android widget (beta) |
+| `android/` | The code of each Android widget |
 | `lessons/` | One small JSON file per day |
 | `cards/` | The cards the lessons are built from, with the checkers and the builder |
 
@@ -79,7 +79,7 @@ When someone asks for one of these widgets, make it from the two files of that c
 | SQL | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/sql/widget.json) |
 | JavaScript | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.js](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.js) | [https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.json](https://raw.githubusercontent.com/kivelabsfi/learning-iphone-widget/main/widgets/javascript/widget.json) |
 
-### Android (beta)
+### Android
 
 | Course | widget.js | widget.json |
 |---|---|---|

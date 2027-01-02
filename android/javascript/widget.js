@@ -1,5 +1,5 @@
 // JavaScript Daily: JavaScript, then TypeScript, from zero to senior: 10 new cards a day, then a 5-question test. Missed cards come back first.
-// An Android widget for the Claude app. Beta: not tried on a real phone yet. Lessons: https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/javascript/<day>.json (read-only).
+// An Android widget for the Claude app. Lessons: https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/javascript/<day>.json (read-only).
 
 const COURSE = { key: "js", url: "https://cdn.jsdelivr.net/gh/kivelabsfi/learning-iphone-widget@main/lessons/javascript/", fresh: 10, test: 5, of: 90, rows: 3, unit: "card", icon: "codeBrackets", name: "JavaScript", short: "JS", ready: "New lesson ready" };
 const WORDS = COURSE.key === "v";   // word cards: [word, kind, meaning, wrong, wrong, note, phrase, sentence]. Code cards: [topic, "code" | "ask", question, answer, wrong, wrong, why, data?]
